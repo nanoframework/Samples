@@ -41,7 +41,7 @@ namespace nanoFramework.Logging
 
             var loggerFactory = new DebugLoggerFactory();
             LogDispatcher.LoggerFactory = loggerFactory;
-            LoggerExtensions.MessageFormatter = typeof(LoggerFormat).GetType().GetMethod("MessageFormatter");
+            LoggerExtensions.MessageFormatter = typeof(LoggerFormat).GetMethod("MessageFormatter");
 
             var logger = (DebugLogger)loggerFactory.GetCurrentClassLogger();
             logger.MinLogLevel = level;
